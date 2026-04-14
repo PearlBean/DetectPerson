@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Person']
+
+roboflow:
+  workspace: ashish-barvaliya-bfg55
+  project: person-detect-uh1o1
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ashish-barvaliya-bfg55/person-detect-uh1o1/dataset/3
