@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Training artifacts and large binaries
+*.pth
+*.pt
+*.onnx
+*.engine
+*.mp4
+
+# Local virtual environments
+.venv/
+venv/
+
+# Experiment outputs
+runs/
